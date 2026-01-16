@@ -6,8 +6,8 @@ export const HeroSection = () => {
     <div className="">
       <div className="max-w-7xl mx-auto mt-20">
         <div className="text-center">
-          <h1 className="text-6xl serif-text">Test Your IELTS Skill,</h1>
-          <h2 className="text-6xl font-bold">Supercharge your preparation</h2>
+          <h1 className="text-5xl sm:text-6xl serif-text mb-5 sm:mb-0">Test Your IELTS Skill,</h1>
+          <h2 className="text-5xl sm:text-6xl font-bold">Supercharge your preparation</h2>
         </div>
         <div className="flex flex-col items-center">
           <p className="text-xl mt-10 max-w-sm mx-auto text-gray-500 dark:text-gray-200 mb-5 text-center">
