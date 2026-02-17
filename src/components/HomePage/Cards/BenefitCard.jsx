@@ -2,20 +2,12 @@
 
 import React from "react";
 import { motion } from "motion/react";
-import {
-  BarChart3,
-  ScanEye,
-  Gauge,
-  Clock,
-  TrendingUp,
-  BookOpen,
-} from "lucide-react";
 
 // --- Visual Components for each Card ---
 
 const AnalyticsVisual = () => {
   return (
-    <div className="flex items-end justify-center h-full gap-2 pb-2 px-4">
+    <div className="flex items-end justify-center h-full gap-2 px-4">
       {[40, 70, 50, 90, 60].map((height, i) => (
         <motion.div
           key={i}
@@ -44,9 +36,9 @@ const AIFeedbackVisual = () => {
         <div className="h-2 w-5/6 bg-slate-300 rounded"></div>
       </div>
       <motion.div
-        className="absolute top-0 left-0 w-full h-[2px] bg-blue-500 shadow-[0_0_15px_rgba(59,130,246,0.8)]"
+        className="absolute top-0 left-0 w-full h-0.5 bg-blue-500 shadow-[0_0_15px_rgba(59,130,246,0.8)]"
         animate={{ top: ["0%", "100%", "0%"] }}
-        transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
+        transition={{ duration: 5, repeat: Infinity, ease: "linear" }}
       />
     </div>
   );
@@ -97,13 +89,13 @@ const TimeManagementVisual = () => {
     <div className="flex items-center justify-center h-full">
       <div className="relative w-16 h-16 rounded-full border-4 border-slate-200">
         <motion.div
-          className="absolute top-1/2 left-1/2 w-[2px] h-6 bg-slate-800 origin-bottom"
+          className="absolute top-1/2 left-1/2 w-0.5 h-6 bg-slate-800 origin-bottom"
           style={{ x: "-50%", y: "-100%" }}
           animate={{ rotate: 360 }}
           transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
         />
         <motion.div
-          className="absolute top-1/2 left-1/2 w-[2px] h-4 bg-blue-500 origin-bottom"
+          className="absolute top-1/2 left-1/2 w-0.5 h-4 bg-blue-500 origin-bottom"
           style={{ x: "-50%", y: "-100%" }}
           animate={{ rotate: 360 }}
           transition={{ duration: 48, repeat: Infinity, ease: "linear" }}
@@ -117,7 +109,7 @@ const TimeManagementVisual = () => {
 const ProgressVisual = () => {
   return (
     <div className="flex items-center justify-center h-full w-full px-4">
-      <svg className="w-full h-[60px] overflow-visible">
+      <svg className="w-full h-15 overflow-visible">
         <motion.path
           d="M 5,50 C 20,50 40,30 60,35 S 100,10 140,5"
           fill="transparent"
@@ -127,11 +119,11 @@ const ProgressVisual = () => {
           initial={{ pathLength: 0 }}
           animate={{ pathLength: 1 }}
           transition={{
-            duration: 2,
+            duration: 5,
             repeat: Infinity,
             repeatType: "loop",
             ease: "easeInOut",
-            repeatDelay: 1,
+            repeatDelay: 2,
           }}
         />
       </svg>
@@ -154,7 +146,7 @@ const StudyMaterialVisual = () => {
         </div>
       </motion.div>
       {/* "Back" cover for visual depth */}
-      <div className="absolute w-12 h-16 bg-blue-50 border border-blue-200 rounded-l-md -translate-x-[2px] z-[-1]" />
+      <div className="absolute w-12 h-16 bg-blue-50 border border-blue-200 rounded-l-md -translate-x-0.5 z-[-1]" />
     </div>
   );
 };
