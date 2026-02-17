@@ -329,7 +329,7 @@ export const Footer = () => {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.9 }}
                 transition={{
-                  duration: 0.3
+                  duration: 0.3,
                 }}
                 onClick={scrollToTop}
                 className="flex items-center gap-2 px-4 py-2 rounded-full bg-muted/50 hover:bg-primary hover:text-primary-foreground transition-all duration-300 group cursor-pointer"
